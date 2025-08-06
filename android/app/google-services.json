@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "835667929219",
+    "firebase_url": "https://bloodlink-1e7f7-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "bloodlink-1e7f7",
+    "storage_bucket": "bloodlink-1e7f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835667929219:android:3eacb5bc80155490c693b6",
+        "android_client_info": {
+          "package_name": "com.example.bloodlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-FtTHItUIF6A9Hit-7bzBS1IvKYdOnYg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
